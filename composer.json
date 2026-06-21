@@ -31,7 +31,7 @@
     },
     "require-dev": {
         "codeigniter4/framework": "^4",
-        "codeigniter/phpstan-codeigniter": "^1.4",
+        "codeigniter/phpstan-codeigniter": "^1.4 || ^2.0",
         "codeigniter4/devkit": "^1",
         "daycry/phpunit-extension-vcr": "^1.0",
         "ergebnis/composer-normalize": "^2.28",
